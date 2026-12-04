@@ -2769,3 +2769,27 @@ section,
   color: color-mix(in srgb, var(--default-color), transparent 60%);
   font-size: 14px;
 }
+/* telefonda hakkimizda baglantisi */
+@media (max-width: 575px) {
+  .about .content .btn-read-more {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+    max-width: 100%;
+    padding: 14px 16px;
+    line-height: 1.4;
+    text-align: center;
+  }
+
+  .about .content .btn-read-more span {
+    font-size: 14px;
+    letter-spacing: 0;
+    line-height: 1.35;
+  }
+
+  .about .content .btn-read-more i {
+    flex: 0 0 auto;
+    margin-left: 0;
+  }
+}
