@@ -1,0 +1,497 @@
+<!--
+=========================================================
+* Volt Free - Bootstrap 5 Dashboard
+=========================================================
+* Product Page: https://themesberg.com/product/admin-dashboard/volt-bootstrap-5-dashboard
+* Copyright 2021 Themesberg (https://www.themesberg.com)
+* License (https://themesberg.com/licensing)
+* Designed and coded by https://themesberg.com
+=========================================================
+* The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software. Please contact us to request a removal.
+-->
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+  <title>Game Cafe | Yönetim Paneli</title>
+  <meta name="description" content="Game Cafe ders projesi duyuru yönetim paneli">
+  <link rel="apple-touch-icon" sizes="120x120" href="assets/img/apple-touch-icon.png">
+  <link rel="icon" type="image/svg+xml" href="assets/img/game-cafe-favicon.svg">
+  <link type="text/css"  rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link type="text/css" href="assets/css/volt.css" rel="stylesheet">
+  <style>
+    body { background:#f5f7fb; } .admin-icon-symbol { display:inline-flex; align-items:center;
+justify-content:center; min-width:1.25rem; font-size:1.15rem; font-weight:800; line-height:1; }
+.admin-icon-info { display:inline-grid; place-items:center; width:16px; height:16px; border:1px solid
+currentColor; border-radius:50%; font-size:.7rem; font-weight:800; } .sidebar-brand { display:flex;
+align-items:center; gap:12px; color:#fff; text-decoration:none; font-weight:800; font-size:1.05rem;
+padding:12px 10px 24px; } .sidebar-brand-mark { display:grid; place-items:center; width:34px; height:34px;
+border-radius:10px; background:#a855f7; color:#fff; font-size:1.1rem; } .sidebar .nav-link.active {
+background:rgba(255,255,255,.11); border-radius:8px; color:#fff; } .sidebar .nav-link { color:#c5cbd4; }
+.sidebar .nav-link:hover { color:#fff; } .admin-topbar { min-height:58px; } .welcome-panel {
+background:linear-gradient(120deg,#281440,#63359a); color:#fff; border-radius:16px; padding:20px 24px; }
+.welcome-panel h1 { color:#fff; font-size:1.55rem; font-weight:800; margin-bottom:6px; } .welcome-panel p {
+margin:0; color:#e5d8f2; } .metric-card { border:0; border-radius:14px; min-height:112px; } .metric-icon {
+display:grid; place-items:center; width:40px; height:40px; border-radius:11px; font-size:1.1rem; }
+.metric-number { font-size:1.5rem; font-weight:800; line-height:1.15; color:#1f2937; } .visitor-chart {
+border:0; border-radius:14px; max-width:1400px; margin-left:auto; margin-right:auto; } .visitor-chart svg { display:block; width:100%; height:auto;
+overflow:visible; } .visitor-chart .grid-line { stroke:#e9edf4; stroke-width:1; } .visitor-chart .chart-bar
+{ fill:#a855f7; } .visitor-chart .chart-bar.today { fill:#6135a8; } .visitor-chart .bar-value {
+fill:#596579; font-size:12px; font-weight:700; text-anchor:middle; } .visitor-chart .bar-label {
+fill:#697586; font-size:12px; text-anchor:middle; } .visitor-chart .today-label { fill:#6135a8;
+font-weight:800; } .form-section-title { font-size:1rem; font-weight:800; color:#252b36; } .image-preview {
+width:100%; max-height:260px; object-fit:cover; border-radius:12px; } .upload-zone { background:#fafbfe;
+border:1px dashed #b8c1d1; border-radius:12px; padding:18px; } .announcement-table td {
+vertical-align:middle; } .announcement-thumb { width:52px; height:42px; object-fit:cover; border-radius:7px;
+} .save-hint { color:#697586; font-size:.84rem; } .file-pill { display:inline-flex; align-items:center;
+gap:7px; margin:4px 5px 0 0; padding:6px 10px; border-radius:999px; background:#edf0f6; color:#404b5a;
+font-size:.8rem; } .form-control:focus, .form-select:focus { border-color:#a855f7; box-shadow:0 0 0 .2rem
+rgba(168,85,247,.14); } @media(max-width:575px) { .welcome-panel { padding:20px; } .welcome-panel h1 {
+font-size:1.3rem; } .announcement-table-wrap { overflow-x:auto; } }
+  </style>
+  </head>
+  <body>
+    <nav class="navbar navbar-dark navbar-theme-primary px-4 col-12 d-lg-none">
+      <a class="navbar-brand me-lg-5" href="index.html">
+        <span class="fw-bolder text-white">Game Cafe</span>
+      </a>
+      <button
+        class="navbar-toggler d-lg-none collapsed"
+        type="button"
+        data-bs-toggle="collapse"
+        data-bs-target="#sidebarMenu"
+        aria-controls="sidebarMenu"
+        aria-expanded="false"
+        aria-label="Menüyü aç"
+      >
+        <span class="navbar-toggler-icon"></span>
+      </button>
+    </nav>
+    <nav id="sidebarMenu" class="sidebar d-lg-block bg-gray-800 text-white collapse" >
+      <div class="sidebar-inner px-4 pt-3">
+        <a class="sidebar-brand" href="index.html">
+          <span class="sidebar-brand-mark">
+          <i class="bi bi-controller" aria-hidden="true"></i></span>
+          <span>GAME CAFE<br>
+          <small class="fw-normal text-gray-400">Yönetim Paneli</small></span>
+        </a>
+        <ul class="nav flex-column pt-2">
+          <li class="nav-item">
+            <a href="index.html" class="nav-link">
+              <span class="sidebar-icon">
+              <span class="admin-icon-symbol">⌂</span></span>
+              <span class="sidebar-text">Siteyi Görüntüle</span>
+            </a>
+          </li>
+          <li class="nav-item active">
+            <a href="announcements.html" class="nav-link active">
+              <span class="sidebar-icon">
+              <span class="admin-icon-symbol">▤</span></span>
+              <span class="sidebar-text">Duyuru Yönetimi</span>
+            </a>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <main class="content">
+      <div class="container-fluid px-3 px-lg-4 py-4">
+        <div class="d-flex justify-content-between align-items-center mb-4 admin-topbar">
+          <div class="d-flex align-items-center gap-2">
+            <span class="text-gray-500">Yönetim</span>
+            <span class="text-gray-400">/</span>
+            <strong>Duyurular</strong>
+          </div>
+          <a href="index.html" class="btn btn-outline-gray-600 btn-sm">Siteye dön <span class="admin-icon-symbol ms-1">↗</span>
+          </a>
+        </div>
+        <section class="welcome-panel mb-4">
+          <div class="d-flex justify-content-between align-items-center flex-wrap gap-3">
+            <div>
+              <h1>Duyuru Yönetimi</h1>
+              <p>Duyurularını oluştur, görsel ve belgelerini ekle.</p>
+            </div>
+            <a href="#announcement-form-card" class="btn btn-white text-primary fw-bold">Yeni duyuru ekle <span class="admin-icon-symbol ms-1">+</span>
+            </a>
+          </div>
+        </section>
+        <section class="row g-3 mb-4" aria-label="Duyuru istatistikleri">
+          <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card metric-card shadow-sm">
+              <div class="card-body d-flex align-items-center gap-3">
+                <span class="metric-icon bg-primary text-white">
+                <span class="admin-icon-symbol">▤</span></span>
+                <div>
+                  <div class="text-gray-500 small">Toplam duyuru</div>
+                  <div class="metric-number" id="metric-total">5</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card metric-card shadow-sm">
+              <div class="card-body d-flex align-items-center gap-3">
+                <span class="metric-icon bg-secondary text-white">
+                <span class="admin-icon-symbol">⌂</span></span>
+                <div>
+                  <div class="text-gray-500 small">Ana sayfada görünen</div>
+                  <div class="metric-number" id="metric-home">3</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card metric-card shadow-sm">
+              <div class="card-body d-flex align-items-center gap-3">
+                <span class="metric-icon bg-tertiary text-white">
+                <span class="admin-icon-symbol">◷</span></span>
+                <div>
+                  <div class="text-gray-500 small">Son 7 gün ziyaretçi</div>
+                  <div class="metric-number">486</div>
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="col-12 col-sm-6 col-xl-3">
+            <div class="card metric-card shadow-sm">
+              <div class="card-body d-flex align-items-center gap-3">
+                <span class="metric-icon bg-info text-white">
+                <span class="admin-icon-symbol">◉</span></span>
+                <div>
+                  <div class="text-gray-500 small">Bugünkü ziyaretçi</div>
+                  <div class="metric-number">67</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+        <section class="card visitor-chart shadow-sm mb-4" aria-labelledby="visitor-chart-title">
+          <div class="card-header bg-white border-0 pt-4 px-4">
+            <div class="d-flex justify-content-between align-items-start flex-wrap gap-2">
+              <div>
+                <h2 id="visitor-chart-title" class="h5 mb-1">Son 7 günlük ziyaretçi</h2>
+                <p class="text-gray-500 small mb-0">1–7 Aralık · Toplam 486 ziyaret</p>
+              </div>
+                <span class="badge bg-primary">Son 7 gün</span>
+            </div>
+          </div>
+          <div class="card-body px-4 pt-2 pb-4">
+            <svg
+              viewBox="0 0 760 250"
+              role="img"
+              aria-label="1-7 Aralık tarihleri arasında günlük ziyaretçi sayıları: 42, 58, 51, 76, 88, 104 ve 67. Bu sayılar örnek proje verisidir."
+            >
+            <line class="grid-line" x1="42" y1="30" x2="744" y2="30"/>
+            <line class="grid-line" x1="42" y1="85" x2="744" y2="85"/>
+            <line class="grid-line" x1="42" y1="140" x2="744" y2="140"/>
+            <line class="grid-line" x1="42" y1="195" x2="744" y2="195"/>
+            <text class="bar-label" x="23" y="199">0</text>
+            <text class="bar-label" x="23" y="144">40</text>
+            <text class="bar-label" x="23" y="89">80</text>
+            <text class="bar-label" x="19" y="34">120</text>
+            <rect class="chart-bar" x="75" y="137" width="52" height="58" rx="7"/>
+            <text class="bar-value" x="101" y="128">42</text>
+            <text class="bar-label" x="101" y="222">1 Ara</text>
+            <rect class="chart-bar" x="171" y="115" width="52" height="80" rx="7"/>
+            <text class="bar-value" x="197" y="106">58</text>
+            <text class="bar-label" x="197" y="222">2 Ara</text>
+            <rect class="chart-bar" x="267" y="125" width="52" height="70" rx="7"/>
+            <text class="bar-value" x="293" y="116">51</text>
+            <text class="bar-label" x="293" y="222">3 Ara</text>
+            <rect class="chart-bar" x="363" y="90" width="52" height="105" rx="7"/>
+            <text class="bar-value" x="389" y="81">76</text>
+            <text class="bar-label" x="389" y="222">4 Ara</text>
+            <rect class="chart-bar" x="459" y="74" width="52" height="121" rx="7"/>
+            <text class="bar-value" x="485" y="65">88</text>
+            <text class="bar-label" x="485" y="222">5 Ara</text>
+            <rect class="chart-bar" x="555" y="52" width="52" height="143" rx="7"/>
+            <text class="bar-value" x="581" y="43">104</text>
+            <text class="bar-label" x="581" y="222">6 Ara</text>
+            <rect class="chart-bar today" x="651" y="103" width="52" height="92" rx="7"/>
+            <text class="bar-value" x="677" y="94">67</text>
+            <text class="bar-label today-label" x="677" y="222">7 Ara</text>
+            </svg>
+            <p class="text-gray-500 small mb-0 mt-1">Ziyaretçi sayıları örnek proje verisidir; gerçek ziyaretleri ölçmek için siteye analiz aracı bağlanmalıdır.</p>
+          </div>
+        </section>
+        <div class="row g-4 align-items-start">
+          <div class="col-12 col-xl-7">
+            <section id="announcement-form-card" class="card border-0 shadow-sm">
+              <div class="card-header bg-white border-0 pt-4 px-4">
+                <h2 class="h5 mb-1">Yeni duyuru oluştur</h2>
+                <p class="text-gray-500 small mb-0">Başlık, tarih, içerik, görsel ve ek dosyaları belirle.</p>
+              </div>
+              <div class="card-body px-4 pb-4">
+                <form id="announcement-form">
+                  <div class="row g-3">
+                    <div class="col-12">
+                      <label for="announcement-title" class="form-label">Duyuru başlığı <span class="text-danger">*</span>
+                      </label>
+                      <input
+                        id="announcement-title"
+                        name="title"
+                        class="form-control"
+                        type="text"
+                        maxlength="120"
+                        placeholder="Örn. Valorant Turnuvası"
+                        required
+                      >
+                    </div>
+                    <div class="col-12">
+                      <label for="announcement-category" class="form-label">Duyuru türü</label>
+                      <select
+                        id="announcement-category"
+                        name="category"
+                        class="form-select"
+                      ><option>Oyun</option><option>Turnuva</option><option>Fiyat güncellemesi</option><option>Altyapı</option><option>Etkinlik</option>
+                      </select>
+                    </div>
+                    <div class="col-12">
+                      <label for="announcement-content" class="form-label">Duyuru içeriği <span class="text-danger">*</span>
+                      </label>
+                      <textarea
+                        id="announcement-content"
+                        name="content"
+                        class="form-control"
+                        rows="5"
+                        maxlength="1200"
+                        placeholder="Duyuru ayrıntılarını yaz..."
+                        required
+                      >
+                      </textarea>
+                      <div class="form-text">Kısa ve anlaşılır bir açıklama ekle.</div>
+                    </div>
+                    <div class="col-12">
+                      <label for="announcement-image" class="form-label">Duyuru görseli</label>
+                      <div class="upload-zone">
+                        <input id="announcement-image" name="image" class="form-control" type="file" accept="image/png,image/jpeg,image/webp">
+                        <div class="form-text">PNG, JPG veya WEBP. Görsel seçildiğinde önizlemesi görünür.</div>
+                        <div id="image-preview" class="mt-3">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <label for="announcement-files" class="form-label">Ek dosyalar</label>
+                      <div class="upload-zone">
+                        <input
+                          id="announcement-files"
+                          name="attachments"
+                          class="form-control"
+                          type="file"
+                          accept=".pdf,.doc,.docx,image/png,image/jpeg,image/webp"
+                          multiple
+                        >
+                        <div class="form-text">PDF, Word (.doc/.docx) veya görsel; birden fazla dosya seçebilirsin.</div>
+                        <div id="attachment-list" class="mt-2">
+                        </div>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <div class="form-check">
+                        <input class="form-check-input" type="checkbox" value="1" id="show-on-home" checked>
+                        <label class="form-check-label" for="show-on-home">Ana sayfada göster</label>
+                      </div>
+                    </div>
+                    <div class="col-12">
+                      <div id="announcement-message" class="alert d-none mb-0" role="status">
+                      </div>
+                    </div>
+                    <div class="col-12 d-flex flex-wrap gap-2">
+                      <button type="submit" class="btn btn-primary">
+                        <span class="admin-icon-symbol me-2">✓</span>Duyuruyu kaydet</button>
+                      <button type="reset" class="btn btn-outline-gray-600">Temizle</button>
+                    </div>
+                  </div>
+                </form>
+                <p class="save-hint mt-3 mb-0">
+                  <span class="admin-icon-info me-1">i</span>Eklenen duyurular bu oturumda listelenir. Kalıcı yayın için sunucu bağlantısı gerekir.</p>
+              </div>
+            </section>
+          </div>
+          <div class="col-12 col-xl-5">
+            <section class="card border-0 shadow-sm">
+              <div class="card-header bg-white border-0 pt-4 px-4">
+                <div class="d-flex justify-content-between align-items-center">
+                  <div>
+                    <h2 class="h5 mb-1">Duyuru listesi</h2>
+                    <p class="text-gray-500 small mb-0">En yeni duyuru ilk sırada</p>
+                  </div>
+                    <span class="badge bg-primary" id="list-count">5 kayıt</span>
+                </div>
+              </div>
+              <div class="card-body px-4">
+                <div class="announcement-table-wrap">
+                  <table class="table announcement-table">
+                    <thead>
+                      <tr>
+                        <th>Duyuru</th>
+                        <th>Tarih</th>
+                        <th>Durum</th>
+                        <th>
+                        </th>
+                      </tr>
+                    </thead>
+                    <tbody id="announcement-table-body">
+                      <tr data-homepage="true">
+                        <td>
+                          <strong>Valorant Turnuvası</strong>
+                          <div class="small text-gray-500">Turnuva</div>
+                        </td>
+                        <td>05.12.2026</td>
+                        <td>
+                          <span class="badge bg-success">Ana sayfa</span>
+                        </td>
+                        <td>
+                          <button class="btn btn-sm btn-outline-gray-600 remove-announcement" type="button" aria-label="Duyuruyu listeden kaldır">×</button>
+                        </td>
+                      </tr>
+                      <tr data-homepage="true">
+                        <td>
+                          <strong>GTA VI Artık Game Cafe’de!</strong>
+                          <div class="small text-gray-500">Oyun</div>
+                        </td>
+                        <td>29.11.2026</td>
+                        <td>
+                          <span class="badge bg-success">Ana sayfa</span>
+                        </td>
+                        <td>
+                          <button class="btn btn-sm btn-outline-gray-600 remove-announcement" type="button" aria-label="Duyuruyu listeden kaldır">×</button>
+                        </td>
+                      </tr>
+                      <tr data-homepage="true">
+                        <td>
+                          <strong>Fiyat Listesi Güncellendi</strong>
+                          <div class="small text-gray-500">Fiyat güncellemesi</div>
+                        </td>
+                        <td>25.11.2026</td>
+                        <td>
+                          <span class="badge bg-success">Ana sayfa</span>
+                        </td>
+                        <td>
+                          <button class="btn btn-sm btn-outline-gray-600 remove-announcement" type="button" aria-label="Duyuruyu listeden kaldır">×</button>
+                        </td>
+                      </tr>
+                      <tr data-homepage="false">
+                        <td>
+                          <strong>Fiber İnternet Altyapısı Kuruldu</strong>
+                          <div class="small text-gray-500">Altyapı</div>
+                        </td>
+                        <td>10.11.2026</td>
+                        <td>
+                          <span class="badge bg-gray-200 text-gray-700">Arşiv</span>
+                        </td>
+                        <td>
+                          <button class="btn btn-sm btn-outline-gray-600 remove-announcement" type="button" aria-label="Duyuruyu listeden kaldır">×</button>
+                        </td>
+                      </tr>
+                      <tr data-homepage="false">
+                        <td>
+                          <strong>FC 27 Artık Game Cafe’de!</strong>
+                          <div class="small text-gray-500">Oyun</div>
+                        </td>
+                        <td>18.09.2026</td>
+                        <td>
+                          <span class="badge bg-gray-200 text-gray-700">Arşiv</span>
+                        </td>
+                        <td>
+                          <button class="btn btn-sm btn-outline-gray-600 remove-announcement" type="button" aria-label="Duyuruyu listeden kaldır">×</button>
+                        </td>
+                      </tr>
+                    </tbody>
+                  </table>
+                </div>
+                <div class="small text-gray-500 mt-2">Liste, mevcut internet sitesi duyurularını örnek olarak gösterir.</div>
+              </div>
+            </section>
+          </div>
+        </div>
+        <footer class="mt-4 pt-3 text-center text-gray-500 small">Game Cafe · Volt Bootstrap şablonu</footer>
+      </div>
+    </main>
+    <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+    <script>
+    (() => {
+      const form = document.getElementById('announcement-form');
+      const imageInput = document.getElementById('announcement-image');
+      const imagePreview = document.getElementById('image-preview');
+      const attachmentInput = document.getElementById('announcement-files');
+      const attachmentList = document.getElementById('attachment-list');
+      const tableBody = document.getElementById('announcement-table-body');
+      const message = document.getElementById('announcement-message');
+      const allowed = ['pdf','doc','docx','png','jpg','jpeg','webp'];
+      let previewUrl = null;
+      // duyuru sayılarını ve liste adedini güncelle
+      function updateStats() {
+        const rows = [...tableBody.querySelectorAll('tr')];
+        document.getElementById('metric-total').textContent = rows.length;
+        document.getElementById('metric-home').textContent = rows.filter(row => row.dataset.homepage === 'true').length;
+        document.getElementById('list-count').textContent = `${rows.length} kayıt`;
+      }
+      // seçilen dosyaları listede göster
+      function showFiles() {
+        attachmentList.replaceChildren();
+        [...attachmentInput.files].forEach(file => {
+          const pill = document.createElement('span');
+          pill.className = 'file-pill';
+          pill.innerHTML = '<span class="admin-icon-symbol">↳</span>';
+          const name = document.createElement('span');
+          name.textContent = file.name;
+          pill.append(name);
+          attachmentList.append(pill);
+        });
+      }
+      imageInput.addEventListener('change', () => {
+        imagePreview.replaceChildren();
+        if (previewUrl) URL.revokeObjectURL(previewUrl);
+        const file = imageInput.files[0];
+        if (!file) return;
+        previewUrl = URL.createObjectURL(file);
+        const img = document.createElement('img');
+        img.src = previewUrl;
+        img.alt = 'Seçilen duyuru görselinin önizlemesi';
+        img.className = 'image-preview mt-2';
+        imagePreview.append(img);
+      });
+      attachmentInput.addEventListener('change', showFiles);
+      tableBody.addEventListener('click', event => {
+        const button = event.target.closest('.remove-announcement');
+        if (!button) return;
+        button.closest('tr').remove();
+        updateStats();
+      });
+      form.addEventListener('reset', () => {
+        const wasSave = form.dataset.submitting === 'true';
+        setTimeout(() => {
+          imagePreview.replaceChildren();
+          attachmentList.replaceChildren();
+          if (!wasSave) {
+            message.className = 'alert d-none mb-0';
+            message.textContent = '';
+          }
+          if (previewUrl) URL.revokeObjectURL(previewUrl);
+          previewUrl = null;
+        }, 0);
+      });
+      // yeni duyuruyu mevcut listeye ekle
+      form.addEventListener('submit', event => {
+        event.preventDefault();
+        const files = [...attachmentInput.files, ...imageInput.files];
+        const invalid = files.find(file =>!allowed.includes(file.name.split('.').pop().toLowerCase())); if (invalid) { message.className = 'alertalert-danger mb-0'; message.textContent = `Desteklenmeyen dosya türü: ${invalid.name}`; return; } const
+title = document.getElementById('announcement-title').value.trim(); const category =
+document.getElementById('announcement-category').value; const onHome =
+document.getElementById('show-on-home').checked; const row = document.createElement('tr');
+row.dataset.homepage = String(onHome); const titleCell = document.createElement('td'); const titleStrong
+= document.createElement('strong'); titleStrong.textContent = title; const categoryText =
+document.createElement('div'); categoryText.className = 'small text-gray-500'; categoryText.textContent
+= category; titleCell.append(titleStrong, categoryText); const dateCell = document.createElement('td');
+dateCell.textContent = new Intl.DateTimeFormat('tr-TR').format(new Date()); const statusCell =
+document.createElement('td'); const badge = document.createElement('span'); badge.className = onHome ?
+'badge bg-success' : 'badge bg-gray-200 text-gray-700'; badge.textContent = onHome ? 'Ana sayfa' :
+'Arşiv'; statusCell.append(badge); const actionCell = document.createElement('td'); const remove =
+document.createElement('button'); remove.type = 'button'; remove.className = 'btn btn-smbtn-outline-gray-600 remove-announcement'; remove.setAttribute('aria-label','Duyuruyu listeden kaldır');remove.textContent = '×'; actionCell.append(remove);
+row.append(titleCell,dateCell,statusCell,actionCell); tableBody.prepend(row); updateStats();
+form.dataset.submitting = 'true'; form.reset(); form.dataset.submitting = 'false'; message.className =
+'alert alert-success mb-0'; message.textContent = 'Duyuru panel önizleme listesine eklendi. Gerçeksiteye yayınlanması için sunucu bağlantısı gerekir.'; }); updateStats(); })();</script>
+  </body>
+</html>

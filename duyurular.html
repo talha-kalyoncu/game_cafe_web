@@ -1,0 +1,598 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Game Cafe | Duyurular</title>
+  <meta name="description" content="Game Cafe oyun, turnuva, fiyat ve altyapı duyuruları.">
+  <meta name="keywords" content="">
+  <!-- Favicons -->
+  <link href="assets/img/game-cafe-favicon.svg" type="image/svg+xml" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet"
+  >
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <style>
+    :root { --background-color: #08060d; --default-color: #e9e3f2; --heading-color: #ffffff; --accent-color:
+#a855f7; --surface-color: #17111f; --contrast-color: #ffffff; --nav-color: #eee8f5; --nav-hover-color:
+#c084fc; --nav-mobile-background-color: #100b16; --nav-dropdown-background-color: #17111f;
+--nav-dropdown-color: #eee8f5; --nav-dropdown-hover-color: #c084fc; } .light-background {
+--background-color: #100b16; --surface-color: #191321; } .dark-background { --background-color: #08060d;
+--surface-color: #17111f; } body, .header, .footer { background-color: #08060d; } .header {
+--background-color: #08060d; } .hero { background: #08060d !important; } .hero h1 { color: #ffffff; } .hero
+p { color: #c5bbd2; } .hero .btn-watch-video { color: #e9e3f2; } .gaming-specs { list-style: none; padding:
+0; margin: 16px 0 0; } .gaming-specs li { color: #d8d0e2; padding: 8px 0; border-bottom: 1px solid #30243b;
+} .gaming-specs li:last-child { border-bottom: 0; } #gamingAreasSlider .carousel-item h3 { color: #fff;
+margin: 8px 0 12px; } #gamingAreasSlider .carousel-item p { color: #c5bbd2; } .gamecafe-modal .modal-content
+{ background:#17111f; color:#eee8f5; border:1px solid #39264d; } .gamecafe-modal .modal-header,
+.gamecafe-modal .modal-footer { border-color:#39264d; } .gamecafe-modal .modal-title { color:#c084fc; }
+.map-placeholder { min-height:190px; display:flex; flex-direction:column; justify-content:center;
+align-items:center; text-align:center; padding:24px; border:1px dashed #68458a; border-radius:12px;
+background:#17111f; color:#c5bbd2; } .map-placeholder i { color:#c084fc; font-size:2rem; margin-bottom:10px;
+} .map-placeholder p { margin:0; } .footer .sitename { color:#fff; } .section-title h2 { color: #c084fc; }
+.service-item, .pricing-tem, .values .card, .faq-item, .contact .info-item, .stats-item { background:
+#17111f; color: #e9e3f2; border-color: #322440; } .service-item h3, .pricing-tem h3, .values .card h3,
+.faq-item h3, .contact .info-item h3 { color: #fff; } .service-item p, .values .card p, .faq-item p,
+.contact .info-item p { color: #c5bbd2; } .values .card .spec-label { color: #c084fc; font-size: 0.78rem;
+font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin: 18px 0 8px; } .values .card
+.spec-list { list-style: none; padding: 0; margin: 0; text-align: left; } .values .card .spec-list li {
+display: flex; gap: 9px; align-items: flex-start; color: #d8d0e2; font-size: .9rem; line-height: 1.55;
+padding: 5px 0; border-bottom: 1px solid #30243b; } .values .card .spec-list li:last-child { border-bottom:
+0; } .values .card .spec-list i { color: #b66bff; flex: 0 0 auto; } .values .card .spec-note { color:
+#a99bb7; font-size: .75rem; margin: 12px 0 0; } .pricing-tem h3, .stats-item i, .pricing-tem .icon i {
+color: #c084fc !important; } .btn-getstarted, .btn-get-started, .btn-buy { background: #8b3dcb;
+border-color: #8b3dcb; color: #fff; } .station-chart .section-title h2 { color:#c084fc; }
+.station-chart-card { max-width:850px; margin:0 auto; padding:30px 38px; display:flex; align-items:center;
+justify-content:center; gap:clamp(35px,8vw,90px); background:#17111f; border:1px solid #30243b;
+border-radius:16px; } .station-donut { --first-end:54.35%; --second-end:86.96%; --station-one:#b66bff;
+--station-two:#4b83f5; --station-three:#19c37d; position:relative; flex:0 0 230px; width:230px;
+height:230px; border-radius:50%; background:conic-gradient(var(--station-one) 0
+var(--first-end),var(--station-two) var(--first-end) var(--second-end),var(--station-three)
+var(--second-end) 100%); } .station-donut::before { content:""; position:absolute; inset:22%;
+border-radius:50%; background:#17111f; } .station-donut-center { position:absolute; inset:0; z-index:1;
+display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+.station-donut-center strong { color:#fff; font-size:2.25rem; line-height:1.1; } .station-donut-center span
+{ color:#b9adca; font-size:.82rem; margin-top:5px; } .station-legend { width:min(100%,390px); }
+.station-legend-item { display:grid; grid-template-columns:14px 1fr auto 48px; align-items:center; gap:12px;
+padding:16px 0; border-bottom:1px solid #30243b; color:#eee8f5; } .station-legend-item:last-child {
+border-bottom:0; } .station-legend-item strong { color:#fff; font-size:1.05rem; } .station-legend-item small
+{ color:#c5bbd2; text-align:right; } .station-dot { width:11px; height:11px; border-radius:50%; } .dot-mid {
+background:#b66bff; } .dot-high { background:#4b83f5; } .dot-ps { background:#19c37d; }
+@media(max-width:575px) { .station-chart-card { padding:26px 18px; flex-direction:column; gap:18px; }
+.station-donut { flex-basis:190px; width:190px; height:190px; } .station-legend-item { gap:9px; } } .stats
+.stats-item .stats-copy { min-width:0; } .stats .stats-item .stats-number { display:flex;
+align-items:baseline; gap:2px; color:#fff; font-size:36px; font-weight:600; line-height:1.15; } .stats
+.stats-item .stats-number span { display:inline-block; color:inherit; font-size:inherit;
+line-height:inherit; } .stats .stats-item .stats-number .stats-suffix { font-size:24px; }
+.gamecafe-modal.announcement-modal .modal-dialog { max-width:min(1120px, calc(100vw - 2rem)); }
+.announcement-modal .modal-content { overflow:hidden; } .announcement-modal .announcement-modal-date {
+display:block; color:#c5bbd2; font-size:.78rem; margin-bottom:6px; } .announcement-modal .modal-title {
+color:#fff; } .announcement-modal-image { display:block; width:100%; height:390px; object-fit:cover;
+border-radius:12px; } .announcement-modal-copy { padding:12px 18px; } .announcement-modal-copy p {
+color:#e0d6e9; font-size:1rem; line-height:1.75; margin:14px 0 0; } .announcement-kind {
+display:inline-block; border-radius:999px; padding:7px 12px; color:#d9b7ff; background:#251534;
+font-weight:700; font-size:.78rem; } .announcement-pdf-link { display:inline-flex; align-items:center;
+margin-top:16px; padding:11px 14px; border-radius:8px; background:#8b3dcb; color:#fff; text-decoration:none;
+font-weight:700; } .announcement-pdf-link:hover { color:#fff; filter:brightness(1.12); }
+.announcement-page-hero { padding:145px 0 32px; text-align:center; background:radial-gradient(ellipse at
+top,#1b1027 0%,#08060d 68%); } .announcement-page-hero .eyebrow { color:#c084fc; letter-spacing:.13em;
+font-size:.8rem; font-weight:800; } .announcement-page-hero h1 { color:#fff; font-size:clamp(2rem,4vw,3rem);
+font-weight:800; margin:12px 0; } .announcement-page-hero p { color:#c5bbd2; margin-bottom:0; }
+@media(max-width:767px) { .announcement-modal-image { height:240px; } .announcement-modal-copy { padding:4px
+8px; } }
+  </style>
+  <!-- =======================================================
+  * Template Name: FlexStart
+  * Template URL: https://bootstrapmade.com/flexstart-bootstrap-startup-template/
+  * Updated: Nov 01 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+  </head>
+  <body class="index-page">
+    <header id="header" class="header d-flex align-items-center fixed-top">
+      <div class="container-fluid container-xl position-relative d-flex align-items-center">
+        <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <i class="bi bi-controller brand-icon" aria-hidden="true"></i>
+        <h1 class="sitename">Game Cafe</h1>
+        </a>
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li>
+              <a href="index.html#hero">Ana Sayfa</a>
+            </li>
+            <li class="dropdown">
+              <a href="index.html#values">
+                <span>Oyun Alanlarımız</span>
+                <i class="bi bi-chevron-down toggle-dropdown"></i>
+              </a>
+              <ul>
+                <li>
+                  <a href="orta-segment-pc.html">Orta Segment PC</a>
+                </li>
+                <li>
+                  <a href="ust-segment-pc.html">Üst Segment PC</a>
+                </li>
+                <li>
+                  <a href="playstation-5-pro.html">PlayStation 5 Pro</a>
+                </li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="hakkimizda.html#about-page">
+                <span>Bizi Tanı</span>
+                <i class="bi bi-chevron-down toggle-dropdown"></i>
+              </a>
+              <ul>
+                <li>
+                  <a href="hakkimizda.html#about-page">Hakkımızda</a>
+                </li>
+                <li>
+                  <a href="hakkimizda.html#mission">Misyonumuz</a>
+                </li>
+                <li>
+                  <a href="hakkimizda.html#vision">Vizyonumuz</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="index.html#pricing">Ücretler</a>
+            </li>
+            <li>
+              <a href="index.html#portfolio">Galeri</a>
+            </li>
+            <li>
+              <a href="duyurular.html">Duyurular</a>
+            </li>
+            <li>
+              <a href="index.html#contact">İletişim</a>
+            </li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+        <a class="btn-getstarted flex-md-shrink-0" href="#pricing">Fiyatları Gör</a>
+      </div>
+    </header>
+    <main class="main">
+      <section class="announcement-page-hero">
+        <div class="container" data-aos="fade-up">
+          <span class="eyebrow">GAME CAFE DUYURULARI</span>
+          <h1>Oyun ve etkinliklerden haberdar ol</h1>
+        </div>
+      </section>
+      <section id="recent-posts" class="recent-posts section">
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Tüm Duyurular</h2>
+        </div>
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-xl-4 col-md-6">
+              <article
+                class="post-item position-relative h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#announcementModalvalorant"
+                style="cursor:pointer;"
+              >
+                <div class="post-img position-relative overflow-hidden">
+                  <img src="assets/img/valorant.jpg" class="img-fluid" alt="Valorant turnuvası duyurusu">
+                  <span class="post-date">05 Aralık 2026 · Turnuva</span>
+                </div>
+                <div class="post-content d-flex flex-column">
+                  <h3 class="post-title">Valorant Turnuvası</h3>
+                  <p>Takımını kur, turnuva duyurusu ve katılım bilgileri için bizi takip et.</p>
+                  <button
+                    class="readmore btn btn-link text-start p-0"
+                    data-bs-toggle="modal"
+                    data-bs-target="#announcementModalvalorant"
+                  >Duyuru ayrıntısı <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </article>
+            </div>        <div class="col-xl-4 col-md-6">
+              <article
+                class="post-item position-relative h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#announcementModalgta6"
+                style="cursor:pointer;"
+              >
+                <div class="post-img position-relative overflow-hidden">
+                  <img src="assets/img/gta6.jpg" class="img-fluid" alt="GTA VI oyun duyurusu">
+                  <span class="post-date">29 Kasım 2026 · Oyun</span>
+                </div>
+                <div class="post-content d-flex flex-column">
+                  <h3 class="post-title">GTA VI Artık Game Cafe’de!</h3>
+                  <p>GTA VI oyun deneyimi artık Game Cafe’de. Yeni macerayı güçlü sistemlerimizde keşfetmek için seni bekliyoruz.</p>
+                  <button
+                    class="readmore btn btn-link text-start p-0"
+                    data-bs-toggle="modal"
+                    data-bs-target="#announcementModalgta6"
+                  >Duyuru ayrıntısı <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </article>
+            </div>        <div class="col-xl-4 col-md-6">
+              <article
+                class="post-item position-relative h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#announcementModalpricing"
+                style="cursor:pointer;"
+              >
+                <div class="post-img position-relative overflow-hidden">
+                  <img src="assets/img/ortam.jpeg" class="img-fluid" alt="Game Cafe güncel fiyat listesi">
+                  <span class="post-date">25 Kasım 2026 · Fiyat güncellemesi</span>
+                </div>
+                <div class="post-content d-flex flex-column">
+                  <h3 class="post-title">Fiyat Listesi Güncellendi</h3>
+                  <p>Oyun alanlarımızın güncel saatlik ücretlerini incele. Fiyat listesi PDF dosyasını duyuru ayrıntısından açabilirsin.</p>
+                  <button
+                    class="readmore btn btn-link text-start p-0"
+                    data-bs-toggle="modal"
+                    data-bs-target="#announcementModalpricing"
+                  >Duyuru ayrıntısı <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </article>
+            </div>        <div class="col-xl-4 col-md-6">
+              <article
+                class="post-item position-relative h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#announcementModalfiber"
+                style="cursor:pointer;"
+              >
+                <div class="post-img position-relative overflow-hidden">
+                  <img src="assets/img/int.jpeg" class="img-fluid" alt="Game Cafe internet altyapısı duyurusu">
+                  <span class="post-date">10 Kasım 2026 · Altyapı</span>
+                </div>
+                <div class="post-content d-flex flex-column">
+                  <h3 class="post-title">Fiber İnternet Altyapısı Kuruldu</h3>
+                  <p>Game Cafe’de fiber internet altyapımız kuruldu. Çevrim içi oyunlarda daha kararlı bağlantı deneyimi seni bekliyor.</p>
+                  <button
+                    class="readmore btn btn-link text-start p-0"
+                    data-bs-toggle="modal"
+                    data-bs-target="#announcementModalfiber"
+                  >Duyuru ayrıntısı <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </article>
+            </div>        <div class="col-xl-4 col-md-6">
+              <article
+                class="post-item position-relative h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#announcementModalfc27"
+                style="cursor:pointer;"
+              >
+                <div class="post-img position-relative overflow-hidden">
+                  <img src="assets/img/fc27.jpg" class="img-fluid" alt="FC 27 oyun gecesi duyurusu">
+                  <span class="post-date">18 Eylül 2026 · Oyun</span>
+                </div>
+                <div class="post-content d-flex flex-column">
+                  <h3 class="post-title">FC 27 Artık Game Cafe’de!</h3>
+                  <p>FC 27 şimdi Game Cafe’de! Arkadaşlarınla karşılaşmak için oyun alanımızda yerini al.</p>
+                  <button
+                    class="readmore btn btn-link text-start p-0"
+                    data-bs-toggle="modal"
+                    data-bs-target="#announcementModalfc27"
+                  >Duyuru ayrıntısı <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+        </div>
+      </section>
+      <div
+        class="modal fade gamecafe-modal announcement-modal"
+        id="announcementModalvalorant"
+        tabindex="-1"
+        aria-labelledby="announcementModalTitlevalorant"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <div class="modal-header">
+              <div>
+                <span class="announcement-modal-date">05 Aralık 2026 · Turnuva</span>
+                <h5 class="modal-title" id="announcementModalTitlevalorant">Valorant Turnuvası</h5>
+              </div>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat">
+              </button>
+            </div>
+            <div class="modal-body p-3 p-lg-4">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                  <img class="announcement-modal-image" src="assets/img/valorant.jpg" alt="Valorant turnuvası duyurusu">
+                </div>
+                <div class="col-lg-6 announcement-modal-copy">
+                  <span class="announcement-kind">Turnuva</span>
+                  <p>Game Cafe’de Valorant turnuvası düzenlenmesi planlanıyor. Turnuva tarihi, takım başvuru koşulları ve ödül
+                    bilgileri netleştiğinde bu duyuru güncellenecek.</p>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn-get-started" data-bs-dismiss="modal">Kapat</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal fade gamecafe-modal announcement-modal"
+        id="announcementModalgta6"
+        tabindex="-1"
+        aria-labelledby="announcementModalTitlegta6"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <div class="modal-header">
+              <div>
+                <span class="announcement-modal-date">29 Kasım 2026 · Oyun</span>
+                <h5 class="modal-title" id="announcementModalTitlegta6">GTA VI Artık Game Cafe’de!</h5>
+              </div>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat">
+              </button>
+            </div>
+            <div class="modal-body p-3 p-lg-4">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                  <img class="announcement-modal-image" src="assets/img/gta6.jpg" alt="GTA VI oyun duyurusu">
+                </div>
+                <div class="col-lg-6 announcement-modal-copy">
+                  <span class="announcement-kind">Oyun</span>
+                  <p>GTA VI artık Game Cafe’de! Yeni macerayı Game Cafe’nin oyun alanlarında keşfetmek için arkadaşlarınla gel.</p>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn-get-started" data-bs-dismiss="modal">Kapat</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal fade gamecafe-modal announcement-modal"
+        id="announcementModalpricing"
+        tabindex="-1"
+        aria-labelledby="announcementModalTitlepricing"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <div class="modal-header">
+              <div>
+                <span class="announcement-modal-date">25 Kasım 2026 · Fiyat güncellemesi</span>
+                <h5 class="modal-title" id="announcementModalTitlepricing">Fiyat Listesi Güncellendi</h5>
+              </div>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat">
+              </button>
+            </div>
+            <div class="modal-body p-3 p-lg-4">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                  <img class="announcement-modal-image" src="assets/img/ortam.jpeg" alt="Game Cafe güncel fiyat listesi">
+                </div>
+                <div class="col-lg-6 announcement-modal-copy">
+                  <span class="announcement-kind">Fiyat güncellemesi</span>
+                  <p>Fiyat listesi güncellendi. Orta segment PC 150 TL/saat, üst segment PC 200 TL/saat ve PlayStation 5 Pro 300 TL/saat.</p>
+                  <a class="announcement-pdf-link" href="assets/docs/game-cafe-fiyat-listesi.pdf" target="_blank" rel="noopener">
+                    <i class="bi bi-file-earmark-pdf me-2"></i>Fiyat Listesini PDF Olarak Aç</a>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn-get-started" data-bs-dismiss="modal">Kapat</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal fade gamecafe-modal announcement-modal"
+        id="announcementModalfiber"
+        tabindex="-1"
+        aria-labelledby="announcementModalTitlefiber"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <div class="modal-header">
+              <div>
+                <span class="announcement-modal-date">10 Kasım 2026 · Altyapı</span>
+                <h5 class="modal-title" id="announcementModalTitlefiber">Fiber İnternet Altyapısı Kuruldu</h5>
+              </div>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat">
+              </button>
+            </div>
+            <div class="modal-body p-3 p-lg-4">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                  <img class="announcement-modal-image" src="assets/img/int.jpeg" alt="Game Cafe internet altyapısı duyurusu">
+                </div>
+                <div class="col-lg-6 announcement-modal-copy">
+                  <span class="announcement-kind">Altyapı</span>
+                  <p>Game Cafe’de fiber internet altyapısı kuruldu. Daha kararlı bağlantı deneyimiyle çevrim içi oyunlarını
+                    kesintisiz sürdür.</p>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn-get-started" data-bs-dismiss="modal">Kapat</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal fade gamecafe-modal announcement-modal"
+        id="announcementModalfc27"
+        tabindex="-1"
+        aria-labelledby="announcementModalTitlefc27"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <div class="modal-header">
+              <div>
+                <span class="announcement-modal-date">18 Eylül 2026 · Oyun</span>
+                <h5 class="modal-title" id="announcementModalTitlefc27">FC 27 Artık Game Cafe’de!</h5>
+              </div>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat">
+              </button>
+            </div>
+            <div class="modal-body p-3 p-lg-4">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                  <img class="announcement-modal-image" src="assets/img/fc27.jpg" alt="FC 27 oyun gecesi duyurusu">
+                </div>
+                <div class="col-lg-6 announcement-modal-copy">
+                  <span class="announcement-kind">Oyun</span>
+                  <p>FC 27 artık Game Cafe’de oynanabilir! Arkadaşlarınla takım kur, sahaya çık ve yeni maç deneyimini oyun alanımızda yaşa.</p>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn-get-started" data-bs-dismiss="modal">Kapat</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </main>
+    <footer id="footer" class="footer">
+      <div class="container footer-top">
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6 footer-about">
+            <a href="index.html#hero" class="d-flex align-items-center">
+              <span class="sitename">Game Cafe</span>
+            </a>
+            <p class="mt-3">Oyun alanları, bilgisayar seçenekleri ve oyuncu etkinlikleriyle buluşma noktası.</p>
+            <div class="footer-contact">
+              <p>
+                <strong>Adres:</strong> Kocaeli Üniversitesi Teknoloji Fakültesi, Umuttepe Yerleşkesi, İzmit / Kocaeli</p>
+              <p>
+                <strong>Telefon:</strong> 000 000 00 00 (örnek)</p>
+              <p>
+                <strong>E-posta:</strong> gamecafe@example.com (örnek)</p>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Hızlı Bağlantılar</h4>
+            <ul>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="hakkimizda.html">Hakkımızda</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="index.html#values">Oyun Alanları</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="index.html#pricing">Ücretler</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="duyurular.html">Duyurular</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="index.html#contact">İletişim</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-3 footer-links">
+            <h4>Oyun Alanları</h4>
+            <ul>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="orta-segment-pc.html">Orta Segment PC</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="ust-segment-pc.html">Üst Segment PC</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="playstation-5-pro.html">PlayStation 5 Pro</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="index.html#recent-posts">Turnuva ve Etkinlikler</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-12">
+            <h4>Sosyal Medya</h4>
+            <p>Game Cafe duyuruları ve paylaşımları</p>
+            <div class="social-links d-flex mb-3">
+              <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                <i class="bi bi-youtube"></i>
+              </a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+            </div>
+            <p>
+              <strong>Web tasarımı:</strong> Talha Kalyoncu</p>
+            <p>
+              <strong>Öğrenci numarası:</strong> 241307096</p>
+          </div>
+        </div>
+      </div>
+      <div class="container copyright text-center mt-4">
+        <p>© <strong class="px-1 sitename">Game Cafe</strong> <span>Tüm hakları saklıdır.</span>
+        </p>
+        <div class="credits">Web tasarımı: Talha Kalyoncu · 241307096 · Kullanılan şablon: FlexStart</div>
+        <a class="btn-getstarted d-inline-block mt-3" href="admin-panel.html" target="_blank" rel="noopener">Yönetim Paneline Git</a>
+      </div>
+    </footer>
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+      <i class="bi bi-arrow-up-short"></i>
+    </a>
+    <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script><!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+    <script>
+    (() => {
+      const data = document.querySelector('#station-chart .station-chart-card');
+      const donut = document.getElementById('station-donut');
+      if (!data || !donut) return;
+      const values = [
+        { label: 'Orta Segment PC', value: Number(data.dataset.stationMid) },
+        { label: 'Üst Segment PC', value: Number(data.dataset.stationUpper) },
+        { label: 'PlayStation 5 Pro', value: Number(data.dataset.stationPs) }
+      ];
+      const total = values.reduce((sum, item) => sum + item.value, 0);
+      if (!total || values.some((item) => !Number.isFinite(item.value))) return;
+      const firstEnd = values[0].value / total * 100;
+      const secondEnd = (values[0].value + values[1].value) / total * 100;
+      donut.style.setProperty('--first-end', `${firstEnd}%`);
+      donut.style.setProperty('--second-end', `${secondEnd}%`);
+      document.getElementById('station-total').textContent = total;
+      values.forEach((item, index) => {
+        document.getElementById(`station-label-${index}`).textContent = item.label;
+        document.getElementById(`station-count-${index}`).textContent = item.value;
+        document.getElementById(`station-percent-${index}`).textContent = `${Math.round(item.value / total * 100)}%`;
+      });
+      donut.setAttribute('aria-label', values.map((item) => `${item.label}: ${item.value}`).join(', '));
+    })();
+  </script>
+  </body>
+</html>

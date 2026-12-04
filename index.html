@@ -1,0 +1,1120 @@
+<!DOCTYPE html>
+<html lang="tr">
+  <head>
+  <meta charset="utf-8">
+  <meta content="width=device-width, initial-scale=1.0" name="viewport">
+  <title>Game Cafe | Ana Sayfa</title>
+  <meta name="description" content="Game Cafe oyun alanları, bilgisayar seçenekleri ve etkinlikler.">
+  <meta name="keywords" content="">
+  <!-- Favicons -->
+  <link href="assets/img/game-cafe-favicon.svg" type="image/svg+xml" rel="icon">
+  <link href="assets/img/apple-touch-icon.png" rel="apple-touch-icon">
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100;0,300;0,400;0,500;0,700;0,900;1,100;1,300;1,400;1,500;1,700;1,900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Nunito:ital,wght@0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+    rel="stylesheet"
+  >
+  <!-- Vendor CSS Files -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <!-- Main CSS File -->
+  <link href="assets/css/main.css" rel="stylesheet">
+  <style>
+    :root { --background-color: #08060d; --default-color: #e9e3f2; --heading-color: #ffffff; --accent-color:
+#a855f7; --surface-color: #17111f; --contrast-color: #ffffff; --nav-color: #eee8f5; --nav-hover-color:
+#c084fc; --nav-mobile-background-color: #100b16; --nav-dropdown-background-color: #17111f;
+--nav-dropdown-color: #eee8f5; --nav-dropdown-hover-color: #c084fc; } .light-background {
+--background-color: #100b16; --surface-color: #191321; } .dark-background { --background-color: #08060d;
+--surface-color: #17111f; } body, .header, .footer { background-color: #08060d; } .header {
+--background-color: #08060d; } .hero { background: #08060d !important; } .hero h1 { color: #ffffff; } .hero
+p { color: #c5bbd2; } .hero .btn-watch-video { color: #e9e3f2; } .gaming-specs { list-style: none; padding:
+0; margin: 16px 0 0; } .gaming-specs li { color: #d8d0e2; padding: 8px 0; border-bottom: 1px solid #30243b;
+} .gaming-specs li:last-child { border-bottom: 0; } #gamingAreasSlider .carousel-item h3 { color: #fff;
+margin: 8px 0 12px; } #gamingAreasSlider .carousel-item p { color: #c5bbd2; } .gamecafe-modal .modal-content
+{ background:#17111f; color:#eee8f5; border:1px solid #39264d; } .gamecafe-modal .modal-header,
+.gamecafe-modal .modal-footer { border-color:#39264d; } .gamecafe-modal .modal-title { color:#c084fc; }
+.map-placeholder { min-height:190px; display:flex; flex-direction:column; justify-content:center;
+align-items:center; text-align:center; padding:24px; border:1px dashed #68458a; border-radius:12px;
+background:#17111f; color:#c5bbd2; } .map-placeholder i { color:#c084fc; font-size:2rem; margin-bottom:10px;
+} .map-placeholder p { margin:0; } .footer .sitename { color:#fff; } .section-title h2 { color: #c084fc; }
+.service-item, .pricing-tem, .values .card, .faq-item, .contact .info-item, .stats-item { background:
+#17111f; color: #e9e3f2; border-color: #322440; } .service-item h3, .pricing-tem h3, .values .card h3,
+.faq-item h3, .contact .info-item h3 { color: #fff; } .service-item p, .values .card p, .faq-item p,
+.contact .info-item p { color: #c5bbd2; } .values .card .spec-label { color: #c084fc; font-size: 0.78rem;
+font-weight: 700; letter-spacing: .08em; text-transform: uppercase; margin: 18px 0 8px; } .values .card
+.spec-list { list-style: none; padding: 0; margin: 0; text-align: left; } .values .card .spec-list li {
+display: flex; gap: 9px; align-items: flex-start; color: #d8d0e2; font-size: .9rem; line-height: 1.55;
+padding: 5px 0; border-bottom: 1px solid #30243b; } .values .card .spec-list li:last-child { border-bottom:
+0; } .values .card .spec-list i { color: #b66bff; flex: 0 0 auto; } .values .card .spec-note { color:
+#a99bb7; font-size: .75rem; margin: 12px 0 0; } .pricing-tem h3, .stats-item i, .pricing-tem .icon i {
+color: #c084fc !important; } .btn-getstarted, .btn-get-started, .btn-buy { background: #8b3dcb;
+border-color: #8b3dcb; color: #fff; } .station-chart .section-title h2 { color:#c084fc; }
+.station-chart-card { max-width:850px; margin:0 auto; padding:30px 38px; display:flex; align-items:center;
+justify-content:center; gap:clamp(35px,8vw,90px); background:#17111f; border:1px solid #30243b;
+border-radius:16px; } .station-donut { --first-end:54.35%; --second-end:86.96%; --station-one:#b66bff;
+--station-two:#4b83f5; --station-three:#19c37d; position:relative; flex:0 0 230px; width:230px;
+height:230px; border-radius:50%; background:conic-gradient(var(--station-one) 0
+var(--first-end),var(--station-two) var(--first-end) var(--second-end),var(--station-three)
+var(--second-end) 100%); } .station-donut::before { content:""; position:absolute; inset:22%;
+border-radius:50%; background:#17111f; } .station-donut-center { position:absolute; inset:0; z-index:1;
+display:flex; flex-direction:column; align-items:center; justify-content:center; text-align:center; }
+.station-donut-center strong { color:#fff; font-size:2.25rem; line-height:1.1; } .station-donut-center span
+{ color:#b9adca; font-size:.82rem; margin-top:5px; } .station-legend { width:min(100%,390px); }
+.station-legend-item { display:grid; grid-template-columns:14px 1fr auto 48px; align-items:center; gap:12px;
+padding:16px 0; border-bottom:1px solid #30243b; color:#eee8f5; } .station-legend-item:last-child {
+border-bottom:0; } .station-legend-item strong { color:#fff; font-size:1.05rem; } .station-legend-item small
+{ color:#c5bbd2; text-align:right; } .station-dot { width:11px; height:11px; border-radius:50%; } .dot-mid {
+background:#b66bff; } .dot-high { background:#4b83f5; } .dot-ps { background:#19c37d; }
+@media(max-width:575px) { .station-chart-card { padding:26px 18px; flex-direction:column; gap:18px; }
+.station-donut { flex-basis:190px; width:190px; height:190px; } .station-legend-item { gap:9px; } } .stats
+.stats-item .stats-copy { min-width:0; } .stats .stats-item .stats-number { display:flex;
+align-items:baseline; gap:2px; color:#fff; font-size:36px; font-weight:600; line-height:1.15; } .stats
+.stats-item .stats-number span { display:inline-block; color:inherit; font-size:inherit;
+line-height:inherit; } .stats .stats-item .stats-number .stats-suffix { font-size:24px; }
+.gamecafe-modal.announcement-modal .modal-dialog { max-width:min(1120px, calc(100vw - 2rem)); }
+.announcement-modal .modal-content { overflow:hidden; } .announcement-modal .announcement-modal-date {
+display:block; color:#c5bbd2; font-size:.78rem; margin-bottom:6px; } .announcement-modal .modal-title {
+color:#fff; } .announcement-modal-image { display:block; width:100%; height:390px; object-fit:cover;
+border-radius:12px; } .announcement-modal-copy { padding:12px 18px; } .announcement-modal-copy p {
+color:#e0d6e9; font-size:1rem; line-height:1.75; margin:14px 0 0; } .announcement-kind {
+display:inline-block; border-radius:999px; padding:7px 12px; color:#d9b7ff; background:#251534;
+font-weight:700; font-size:.78rem; } .announcement-pdf-link { display:inline-flex; align-items:center;
+margin-top:16px; padding:11px 14px; border-radius:8px; background:#8b3dcb; color:#fff; text-decoration:none;
+font-weight:700; } .announcement-pdf-link:hover { color:#fff; filter:brightness(1.12); }
+.announcement-page-hero { padding:145px 0 32px; text-align:center; background:radial-gradient(ellipse at
+top,#1b1027 0%,#08060d 68%); } .announcement-page-hero .eyebrow { color:#c084fc; letter-spacing:.13em;
+font-size:.8rem; font-weight:800; } .announcement-page-hero h1 { color:#fff; font-size:clamp(2rem,4vw,3rem);
+font-weight:800; margin:12px 0; } .announcement-page-hero p { color:#c5bbd2; margin-bottom:0; }
+@media(max-width:767px) { .announcement-modal-image { height:240px; } .announcement-modal-copy { padding:4px
+8px; } } .announcement-more-wrap { display:flex; justify-content:center; margin-top:30px; }
+.announcement-more-button { display:inline-flex; align-items:center; justify-content:center; gap:12px;
+min-width:190px; padding:14px 24px; border:1px solid #b66bff; border-radius:8px; color:#fff;
+background:linear-gradient(135deg,#a855f7,#7c35b5); box-shadow:0 8px 24px rgba(168,85,247,.22);
+font-weight:700; text-decoration:none; transition:transform .2s ease, box-shadow .2s ease, background .2s
+ease; } .announcement-more-button i { font-size:1.1rem; transition:transform .2s ease; }
+.announcement-more-button:hover { color:#fff; transform:translateY(-2px); box-shadow:0 12px 28px
+rgba(168,85,247,.34); } .announcement-more-button:hover i { transform:translateX(4px); }
+  </style>
+  <!-- =======================================================
+  * Template Name: FlexStart
+  * Template URL: https://bootstrapmade.com/flexstart-bootstrap-startup-template/
+  * Updated: Nov 01 2024 with Bootstrap v5.3.3
+  * Author: BootstrapMade.com
+  * License: https://bootstrapmade.com/license/
+  ======================================================== -->
+  </head>
+  <body class="index-page">
+    <header id="header" class="header d-flex align-items-center fixed-top">
+      <div class="container-fluid container-xl position-relative d-flex align-items-center">
+        <a href="index.html" class="logo d-flex align-items-center me-auto">
+        <i class="bi bi-controller brand-icon" aria-hidden="true"></i>
+        <h1 class="sitename">Game Cafe</h1>
+        </a>
+        <nav id="navmenu" class="navmenu">
+          <ul>
+            <li>
+              <a href="index.html#hero">Ana Sayfa</a>
+            </li>
+            <li class="dropdown">
+              <a href="index.html#values">
+                <span>Oyun Alanlarımız</span>
+                <i class="bi bi-chevron-down toggle-dropdown"></i>
+              </a>
+              <ul>
+                <li>
+                  <a href="orta-segment-pc.html">Orta Segment PC</a>
+                </li>
+                <li>
+                  <a href="ust-segment-pc.html">Üst Segment PC</a>
+                </li>
+                <li>
+                  <a href="playstation-5-pro.html">PlayStation 5 Pro</a>
+                </li>
+              </ul>
+            </li>
+            <li class="dropdown">
+              <a href="hakkimizda.html#about-page">
+                <span>Bizi Tanı</span>
+                <i class="bi bi-chevron-down toggle-dropdown"></i>
+              </a>
+              <ul>
+                <li>
+                  <a href="hakkimizda.html#about-page">Hakkımızda</a>
+                </li>
+                <li>
+                  <a href="hakkimizda.html#mission">Misyonumuz</a>
+                </li>
+                <li>
+                  <a href="hakkimizda.html#vision">Vizyonumuz</a>
+                </li>
+              </ul>
+            </li>
+            <li>
+              <a href="index.html#pricing">Ücretler</a>
+            </li>
+            <li>
+              <a href="index.html#portfolio">Galeri</a>
+            </li>
+            <li>
+              <a href="duyurular.html">Duyurular</a>
+            </li>
+            <li>
+              <a href="index.html#contact">İletişim</a>
+            </li>
+          </ul>
+          <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+        </nav>
+        <a class="btn-getstarted flex-md-shrink-0" href="#pricing">Fiyatları Gör</a>
+      </div>
+    </header>
+    <main class="main">
+      <!-- ana giriş bölümü -->
+      <section id="hero" class="hero section">
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-lg-6 order-2 order-lg-1 d-flex flex-column justify-content-center">
+              <h1 data-aos="fade-up">Game Cafe’de oyunun keyfi başlar</h1>
+              <p data-aos="fade-up" data-aos-delay="100">Orta ve üst segment bilgisayarlar, PlayStation alanı ve arkadaşlarınla güzel bir oyun deneyimi.</p>
+              <div class="d-flex flex-column flex-md-row" data-aos="fade-up" data-aos-delay="200">
+                <a href="#about" class="btn-get-started">Oyun Alanlarını Keşfet <i class="bi bi-arrow-right"></i>
+                </a>
+                <a href="#pricing" class="btn-watch-video d-flex align-items-center justify-content-center ms-0 ms-md-4 mt-4 mt-md-0">
+                  <i class="bi bi-play-circle"></i>
+                  <span>Fiyat Listesi</span>
+                </a>
+              </div>
+            </div>
+            <div class="col-lg-6 order-1 order-lg-2" data-aos="zoom-out">
+              <img src="assets/img/kapak-re.png" class="img-fluid animated" alt="">
+            </div>
+          </div>
+        </div>
+      </section><!-- ana giriş bölümü sonu -->
+      <!-- hakkımızda alanı -->
+      <section id="about" class="about section">
+        <div class="container" data-aos="fade-up">
+          <div class="row gx-0 align-items-center">
+            <div class="col-lg-6 d-flex flex-column justify-content-center" data-aos="fade-up" data-aos-delay="200">
+              <div class="content">
+                <h3>Game Cafe Hakkında</h3>
+                <h2>Oyuncuların buluştuğu, oyunla dolu bir alan.</h2>
+                <p>Game Cafe; farklı bilgisayar seçeneklerini, PlayStation alanını ve oyuncu etkinliklerini bir arada sunmak
+                  üzere tasarlanmış bir internet kafe projesidir.</p>
+                <a href="hakkimizda.html#about-page" class="btn-read-more d-inline-flex align-items-center justify-content-center">
+                  <span>Hakkımızda ve Değerlerimiz</span>
+                  <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+            </div>
+            <div class="col-lg-6 d-flex align-items-center" data-aos="zoom-out" data-aos-delay="200">
+              <img src="assets/img/ortam.jpeg" class="img-fluid" alt="Game Cafe oyun alanı">
+            </div>
+          </div>
+        </div>
+      </section><!-- hakkımızda alanı sonu -->
+      <!-- oyun alanları kaydırıcısı -->
+      <section id="values" class="values section">
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Oyun Alanlarımız</h2>
+          <p>Game Cafe’de sana uygun oyun alanını keşfet</p>
+        </div>
+        <div class="container">
+          <div id="gamingAreasSlider" class="carousel slide" data-bs-ride="carousel" data-bs-interval="5000">
+            <div class="carousel-indicators">
+              <button
+                type="button"
+                data-bs-target="#gamingAreasSlider"
+                data-bs-slide-to="0"
+                class="active"
+                aria-current="true"
+                aria-label="Orta Segment PC"
+              >
+              </button>
+              <button type="button" data-bs-target="#gamingAreasSlider" data-bs-slide-to="1" aria-label="Üst Segment PC">
+              </button>
+              <button type="button" data-bs-target="#gamingAreasSlider" data-bs-slide-to="2" aria-label="PlayStation 5 Pro">
+              </button>
+            </div>
+            <div class="carousel-inner">
+              <div
+                class="carousel-item active"
+                role="link"
+                tabindex="0"
+                data-detail="orta-segment-pc.html"
+                onclick="window.location.href=this.dataset.detail"
+                style="cursor:pointer;"
+              >
+                <div class="row align-items-center gy-4 p-4 p-lg-5 rounded-4" style="background:#17111f; min-height:390px;">
+                  <div class="col-lg-6 text-center">
+                    <img
+  src="assets/img/orta-pc.jpeg"
+  class="img-fluid rounded-3"
+  alt="Orta segment oyun bilgisayarı"
+  style="max-height:330px; object-fit:cover;"
+>
+                  </div>
+                  <div class="col-lg-6">
+                    <span class="spec-label">Dengeli oyun deneyimi</span>
+                    <h3>Orta Segment PC</h3>
+                    <p>Günlük ve rekabetçi oyunlar için dengeli sistem özelliklerini incele.</p>
+                    <ul class="gaming-specs">
+                      <li>
+                        <span>
+                        <strong>İşlemci:</strong> AMD Ryzen 5 5600</span>
+                      </li>
+                      <li>
+                        <span>
+                        <strong>Ekran kartı:</strong> NVIDIA GeForce RTX 4060</span>
+                      </li>
+                      <li>
+                        <span>
+                        <strong>Bellek:</strong> 16 GB DDR4</span>
+                      </li>
+                      <li>
+                        <span>
+                        <strong>Monitör:</strong> 24 inç, 180 Hz</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="carousel-item"
+                role="link"
+                tabindex="0"
+                data-detail="ust-segment-pc.html"
+                onclick="window.location.href=this.dataset.detail"
+                style="cursor:pointer;"
+              >
+                <div class="row align-items-center gy-4 p-4 p-lg-5 rounded-4" style="background:#17111f; min-height:390px;">
+                  <div class="col-lg-6 text-center">
+                    <img
+  src="assets/img/ust-pc.jpeg"
+  class="img-fluid rounded-3"
+  alt="Üst segment oyun bilgisayarı"
+  style="max-height:330px; object-fit:cover;"
+>
+                  </div>
+                  <div class="col-lg-6">
+                    <span class="spec-label">Yüksek performans</span>
+                    <h3>Üst Segment PC</h3>
+                    <p>Yüksek performans ve akıcı rekabetçi oyun deneyimi için güçlü sistem.</p>
+                    <ul class="gaming-specs">
+                      <li>
+                        <span>
+                        <strong>İşlemci:</strong> AMD Ryzen 7 7800X3D</span>
+                      </li>
+                      <li>
+                        <span>
+                        <strong>Ekran kartı:</strong> NVIDIA GeForce RTX 5070</span>
+                      </li>
+                      <li>
+                        <span>
+                        <strong>Bellek:</strong> 32 GB DDR5</span>
+                      </li>
+                      <li>
+                        <span>
+                        <strong>Monitör:</strong> 27 inç, 240 Hz</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+              <div
+                class="carousel-item"
+                role="link"
+                tabindex="0"
+                data-detail="playstation-5-pro.html"
+                onclick="window.location.href=this.dataset.detail"
+                style="cursor:pointer;"
+              >
+                <div class="row align-items-center gy-4 p-4 p-lg-5 rounded-4" style="background:#17111f; min-height:390px;">
+                  <div class="col-lg-6 text-center">
+                    <img
+  src="assets/img/ps.jpeg"
+  class="img-fluid rounded-3"
+  alt="PlayStation 5 Pro oyun alanı"
+  style="max-height:330px; object-fit:cover;"
+>
+                  </div>
+                  <div class="col-lg-6">
+                    <span class="spec-label">Konsol deneyimi</span>
+                    <h3>PlayStation 5 Pro</h3>
+                    <p>Arkadaşlarınla büyük ekranda konsol oyunlarının keyfini çıkar.</p>
+                    <ul class="gaming-specs">
+                      <li>
+                        <span>
+                        <strong>Konsol:</strong> PlayStation 5 Pro</span>
+                      </li>
+                      <li>
+                        <span>
+                        <strong>Ekran:</strong> 65 inç 4K televizyon</span>
+                      </li>
+                      <li>
+                        <span>
+                        <strong>Kontrolcü:</strong> DualSense kablosuz kontrolcü</span>
+                      </li>
+                    </ul>
+                  </div>
+                </div>
+              </div>
+            </div>
+            <button
+              class="carousel-control-prev"
+              type="button"
+              data-bs-target="#gamingAreasSlider"
+              data-bs-slide="prev"
+              aria-label="Önceki oyun alanı"
+            >
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            </button>
+            <button
+              class="carousel-control-next"
+              type="button"
+              data-bs-target="#gamingAreasSlider"
+              data-bs-slide="next"
+              aria-label="Sonraki oyun alanı"
+            >
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            </button>
+          </div>
+        </div>
+      </section><!-- oyun alanları kaydırıcısı sonu -->
+      <!-- ücretler bölümü -->
+      <section id="pricing" class="pricing section">
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Saatlik Kullanım Ücretleri</h2>
+          <p>Oyun alanlarımıza göre saatlik kullanım ücretleri<br>
+          </p>
+        </div>
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+              <div class="pricing-tem">
+                <h3>Orta Segment PC</h3>
+                <div class="price">
+                  <sup>₺</sup>150<span> / saat</span>
+                </div>
+                <div class="icon">
+                  <i class="bi bi-pc-display"></i>
+                </div>
+                <ul>
+                  <li>Orta segment oyun bilgisayarı</li>
+                  <li>Güncel oyunlara erişim</li>
+                  <li>Saatlik kullanım</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+              <div class="pricing-tem">
+                <span class="featured">Popüler</span>
+                <h3>Üst Segment PC</h3>
+                <div class="price">
+                  <sup>₺</sup>200<span> / saat</span>
+                </div>
+                <div class="icon">
+                  <i class="bi bi-pc-display-horizontal"></i>
+                </div>
+                <ul>
+                  <li>Yüksek performanslı oyun bilgisayarı</li>
+                  <li>Rekabetçi oyun deneyimi</li>
+                  <li>Saatlik kullanım</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-lg-4 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+              <div class="pricing-tem">
+                <h3>PlayStation 5 Pro</h3>
+                <div class="price">
+                  <sup>₺</sup>300<span> / saat</span>
+                </div>
+                <div class="icon">
+                  <i class="bi bi-controller"></i>
+                </div>
+                <ul>
+                  <li>PlayStation 5 Pro</li>
+                  <li>65 inç 4K televizyon</li>
+                  <li>Saatlik kullanım</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section><!-- ücretler bölümü sonu -->
+      <section id="recent-posts" class="recent-posts section">
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Duyurular ve Etkinlikler</h2>
+          <p>Oyun, turnuva ve etkinlik haberleri</p>
+        </div>
+        <div class="container">
+          <div class="row gy-4">
+            <div class="col-xl-4 col-md-6">
+              <article
+                class="post-item position-relative h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#announcementModalvalorant"
+                style="cursor:pointer;"
+              >
+                <div class="post-img position-relative overflow-hidden">
+                  <img src="assets/img/valorant.jpg" class="img-fluid" alt="Valorant turnuvası duyurusu">
+                  <span class="post-date">05 Aralık 2026 · Turnuva</span>
+                </div>
+                <div class="post-content d-flex flex-column">
+                  <h3 class="post-title">Valorant Turnuvası</h3>
+                  <p>Takımını kur, turnuva duyurusu ve katılım bilgileri için bizi takip et.</p>
+                  <button
+                    class="readmore btn btn-link text-start p-0"
+                    data-bs-toggle="modal"
+                    data-bs-target="#announcementModalvalorant"
+                  >Duyuru ayrıntısı <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </article>
+            </div>        <div class="col-xl-4 col-md-6">
+              <article
+                class="post-item position-relative h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#announcementModalgta6"
+                style="cursor:pointer;"
+              >
+                <div class="post-img position-relative overflow-hidden">
+                  <img src="assets/img/gta6.jpg" class="img-fluid" alt="GTA VI oyun duyurusu">
+                  <span class="post-date">29 Kasım 2026 · Oyun</span>
+                </div>
+                <div class="post-content d-flex flex-column">
+                  <h3 class="post-title">GTA VI Artık Game Cafe’de!</h3>
+                  <p>GTA VI oyun deneyimi artık Game Cafe’de. Yeni macerayı güçlü sistemlerimizde keşfetmek için seni bekliyoruz.</p>
+                  <button
+                    class="readmore btn btn-link text-start p-0"
+                    data-bs-toggle="modal"
+                    data-bs-target="#announcementModalgta6"
+                  >Duyuru ayrıntısı <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </article>
+            </div>        <div class="col-xl-4 col-md-6">
+              <article
+                class="post-item position-relative h-100"
+                data-bs-toggle="modal"
+                data-bs-target="#announcementModalpricing"
+                style="cursor:pointer;"
+              >
+                <div class="post-img position-relative overflow-hidden">
+                  <img src="assets/img/ortam.jpeg" class="img-fluid" alt="Game Cafe güncel fiyat listesi">
+                  <span class="post-date">25 Kasım 2026 · Fiyat güncellemesi</span>
+                </div>
+                <div class="post-content d-flex flex-column">
+                  <h3 class="post-title">Fiyat Listesi Güncellendi</h3>
+                  <p>Oyun alanlarımızın güncel saatlik ücretlerini incele. Fiyat listesi PDF dosyasını duyuru ayrıntısından açabilirsin.</p>
+                  <button
+                    class="readmore btn btn-link text-start p-0"
+                    data-bs-toggle="modal"
+                    data-bs-target="#announcementModalpricing"
+                  >Duyuru ayrıntısı <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+              </article>
+            </div>
+          </div>
+          <div class="announcement-more-wrap">
+            <a class="announcement-more-button" href="duyurular.html">
+              <span>Daha Fazla</span>
+              <i class="bi bi-arrow-right"></i>
+            </a>
+          </div>
+        </div>
+      </section>
+      <!-- oyun istasyonu dağılım grafiği -->
+      <section id="station-chart" class="station-chart section">
+        <div class="container" data-aos="fade-up">
+          <div class="section-title">
+            <h2>Oyun İstasyonu Dağılımı</h2>
+            <p>Bilgisayar ve PlayStation alanlarının toplam içindeki dağılımı</p>
+          </div>
+          <div class="station-chart-card" data-station-mid="50" data-station-upper="30" data-station-ps="12">
+            <div class="station-donut" id="station-donut" role="img" aria-label="Oyun istasyonlarının dağılım grafiği">
+              <div class="station-donut-center">
+                <strong id="station-total">92</strong>
+                <span>toplam istasyon</span>
+              </div>
+            </div>
+            <div class="station-legend" aria-label="Grafik değerleri">
+              <div class="station-legend-item">
+                <span class="station-dot dot-mid"></span>
+                <span class="station-label" id="station-label-0">Orta Segment PC</span>
+                <strong id="station-count-0">50</strong>
+                <small id="station-percent-0">54%</small>
+              </div>
+              <div class="station-legend-item">
+                <span class="station-dot dot-high"></span>
+                <span class="station-label" id="station-label-1">Üst Segment PC</span>
+                <strong id="station-count-1">30</strong>
+                <small id="station-percent-1">33%</small>
+              </div>
+              <div class="station-legend-item">
+                <span class="station-dot dot-ps"></span>
+                <span class="station-label" id="station-label-2">PlayStation 5 Pro</span>
+                <strong id="station-count-2">12</strong>
+                <small id="station-percent-2">13%</small>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section><!-- oyun istasyonu dağılım grafiği sonu -->
+      <!-- istatistikler -->
+      <section id="stats" class="stats section">
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="row gy-4">
+            <div class="col-lg-3 col-md-6">
+              <div class="stats-item d-flex align-items-center w-100 h-100">
+                <i class="bi bi-wifi flex-shrink-0"></i>
+                <div class="stats-copy">
+                  <span data-purecounter-start="0" data-purecounter-end="1000" data-purecounter-duration="1" class="purecounter"></span>
+                  <p>İnternet Hızı (Mbps)</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <div class="stats-item d-flex align-items-center w-100 h-100">
+                <i class="bi bi-pc-display flex-shrink-0"></i>
+                <div class="stats-copy">
+                  <div class="stats-number">
+                    <span data-purecounter-start="0" data-purecounter-end="100" data-purecounter-duration="1" class="purecounter"></span>
+                    <span class="stats-suffix">+</span>
+                  </div>
+                  <p>PC Oyunu</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <div class="stats-item d-flex align-items-center w-100 h-100">
+                <i class="bi bi-controller flex-shrink-0"></i>
+                <div class="stats-copy">
+                  <div class="stats-number">
+                    <span data-purecounter-start="0" data-purecounter-end="100" data-purecounter-duration="1" class="purecounter"></span>
+                    <span class="stats-suffix">+</span>
+                  </div>
+                  <p>PlayStation Oyunu</p>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-3 col-md-6">
+              <div class="stats-item d-flex align-items-center w-100 h-100">
+                <i class="bi bi-clock-history flex-shrink-0"></i>
+                <div class="stats-copy">
+                  <div class="stats-number">
+                    <span data-purecounter-start="0" data-purecounter-end="12" data-purecounter-duration="1" class="purecounter"></span>
+                    <span class="stats-suffix"> saat</span>
+                  </div>
+                  <p>Her Gün Açığız</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section><!-- istatistikler sonu -->
+      <!-- öne çıkan özellikler -->
+      <section id="features" class="features section">
+        <!-- bölüm başlığı -->
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Oyuncu Deneyimi</h2>
+          <p>Game Cafe’de seni bekleyenler<br>
+          </p>
+        </div><!-- bölüm başlığı sonu -->
+        <div class="container">
+          <div class="row gy-5">
+            <div class="col-xl-6" data-aos="zoom-out" data-aos-delay="100">
+              <img src="assets/img/kapak2.png" class="img-fluid" alt="Game Cafe oyuncu deneyimi">
+            </div>
+            <div class="col-xl-6 d-flex">
+              <div class="row align-self-center gy-4">
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="200">
+                  <div class="feature-box d-flex align-items-center">
+                    <i class="bi bi-check"></i>
+                    <h3>Dengeli orta segment bilgisayarlar</h3>
+                  </div>
+                </div><!-- özellik kartı sonu -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="300">
+                  <div class="feature-box d-flex align-items-center">
+                    <i class="bi bi-check"></i>
+                    <h3>Yüksek performanslı PC seçenekleri</h3>
+                  </div>
+                </div><!-- özellik kartı sonu -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="400">
+                  <div class="feature-box d-flex align-items-center">
+                    <i class="bi bi-check"></i>
+                    <h3>PlayStation 5 Pro oyun alanı</h3>
+                  </div>
+                </div><!-- özellik kartı sonu -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="500">
+                  <div class="feature-box d-flex align-items-center">
+                    <i class="bi bi-check"></i>
+                    <h3>65 inç 4K konsol ekranı</h3>
+                  </div>
+                </div><!-- özellik kartı sonu -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="600">
+                  <div class="feature-box d-flex align-items-center">
+                    <i class="bi bi-check"></i>
+                    <h3>Saatlik kullanım seçenekleri</h3>
+                  </div>
+                </div><!-- özellik kartı sonu -->
+                <div class="col-md-6" data-aos="fade-up" data-aos-delay="700">
+                  <div class="feature-box d-flex align-items-center">
+                    <i class="bi bi-check"></i>
+                    <h3>Turnuva ve oyun duyuruları</h3>
+                  </div>
+                </div><!-- özellik kartı sonu -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </section><!-- öne çıkan özellikler sonu -->
+      <!-- galeri bölümü -->
+      <section id="portfolio" class="portfolio section">
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Game Cafe Galerisi</h2>
+          <p>Oyun alanlarımızdan görüntüler</p>
+        </div>
+        <div class="container">
+          <div class="isotope-layout" data-default-filter="*" data-layout="masonry" data-sort="original-order">
+            <ul class="portfolio-filters isotope-filters" data-aos="fade-up" data-aos-delay="100">
+              <li data-filter="*" class="filter-active">Tümü</li>
+              <li data-filter=".filter-pc">Bilgisayar Alanı</li>
+              <li data-filter=".filter-ps">PlayStation</li>
+              <li data-filter=".filter-cafe">Kafe</li>
+            </ul>
+            <div class="row gy-4 isotope-container" data-aos="fade-up" data-aos-delay="200">
+              <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-pc">
+                <div class="portfolio-content h-100">
+                  <img src="assets/img/orta-pc.jpeg" class="img-fluid" alt="Orta segment bilgisayar alanı">
+                  <div class="portfolio-info">
+                    <h4>Orta Segment PC</h4>
+                    <p>Dengeli oyun alanı</p>
+                    <a href="assets/img/orta-pc.jpeg" title="Orta Segment PC" data-gallery="gamecafe-gallery" class="glightbox preview-link">
+                      <i class="bi bi-zoom-in"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-pc">
+                <div class="portfolio-content h-100">
+                  <img src="assets/img/ust-pc.jpeg" class="img-fluid" alt="Üst segment bilgisayar alanı">
+                  <div class="portfolio-info">
+                    <h4>Üst Segment PC</h4>
+                    <p>Yüksek performanslı oyun alanı</p>
+                    <a href="assets/img/ust-pc.jpeg" title="Üst Segment PC" data-gallery="gamecafe-gallery" class="glightbox preview-link">
+                      <i class="bi bi-zoom-in"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-ps">
+                <div class="portfolio-content h-100">
+                  <img src="assets/img/ps.jpeg" class="img-fluid" alt="PlayStation oyun alanı">
+                  <div class="portfolio-info">
+                    <h4>PlayStation Alanı</h4>
+                    <p>Konsol oyun deneyimi</p>
+                    <a href="assets/img/ps.jpeg" title="PlayStation Alanı" data-gallery="gamecafe-gallery" class="glightbox preview-link">
+                      <i class="bi bi-zoom-in"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-4 col-md-6 portfolio-item isotope-item filter-cafe">
+                <div class="portfolio-content h-100">
+                  <img src="assets/img/ortam.jpeg" class="img-fluid" alt="Game Cafe iç mekânı">
+                  <div class="portfolio-info">
+                    <h4>Kafe Alanı</h4>
+                    <p>Oyun aralarında buluşma alanı</p>
+                    <a href="assets/img/ortam.jpeg" title="Kafe Alanı" data-gallery="gamecafe-gallery" class="glightbox preview-link">
+                      <i class="bi bi-zoom-in"></i>
+                    </a>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section><!-- galeri bölümü sonu -->
+      <!-- duyurular -->
+      <div
+        class="modal fade gamecafe-modal announcement-modal"
+        id="announcementModalvalorant"
+        tabindex="-1"
+        aria-labelledby="announcementModalTitlevalorant"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <div class="modal-header">
+              <div>
+                <span class="announcement-modal-date">05 Aralık 2026 · Turnuva</span>
+                <h5 class="modal-title" id="announcementModalTitlevalorant">Valorant Turnuvası</h5>
+              </div>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat">
+              </button>
+            </div>
+            <div class="modal-body p-3 p-lg-4">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                  <img class="announcement-modal-image" src="assets/img/valorant.jpg" alt="Valorant turnuvası duyurusu">
+                </div>
+                <div class="col-lg-6 announcement-modal-copy">
+                  <span class="announcement-kind">Turnuva</span>
+                  <p>Game Cafe’de Valorant turnuvası düzenlenmesi planlanıyor. Turnuva tarihi, takım başvuru koşulları ve ödül
+                    bilgileri netleştiğinde bu duyuru güncellenecek.</p>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn-get-started" data-bs-dismiss="modal">Kapat</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal fade gamecafe-modal announcement-modal"
+        id="announcementModalgta6"
+        tabindex="-1"
+        aria-labelledby="announcementModalTitlegta6"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <div class="modal-header">
+              <div>
+                <span class="announcement-modal-date">29 Kasım 2026 · Oyun</span>
+                <h5 class="modal-title" id="announcementModalTitlegta6">GTA VI Artık Game Cafe’de!</h5>
+              </div>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat">
+              </button>
+            </div>
+            <div class="modal-body p-3 p-lg-4">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                  <img class="announcement-modal-image" src="assets/img/gta6.jpg" alt="GTA VI oyun duyurusu">
+                </div>
+                <div class="col-lg-6 announcement-modal-copy">
+                  <span class="announcement-kind">Oyun</span>
+                  <p>GTA VI artık Game Cafe’de! Yeni macerayı Game Cafe’nin oyun alanlarında keşfetmek için arkadaşlarınla gel.</p>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn-get-started" data-bs-dismiss="modal">Kapat</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div
+        class="modal fade gamecafe-modal announcement-modal"
+        id="announcementModalpricing"
+        tabindex="-1"
+        aria-labelledby="announcementModalTitlepricing"
+        aria-hidden="true"
+      >
+        <div class="modal-dialog modal-xl modal-dialog-centered modal-dialog-scrollable">
+          <div class="modal-content">
+            <div class="modal-header">
+              <div>
+                <span class="announcement-modal-date">25 Kasım 2026 · Fiyat güncellemesi</span>
+                <h5 class="modal-title" id="announcementModalTitlepricing">Fiyat Listesi Güncellendi</h5>
+              </div>
+              <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Kapat">
+              </button>
+            </div>
+            <div class="modal-body p-3 p-lg-4">
+              <div class="row g-4 align-items-center">
+                <div class="col-lg-6">
+                  <img class="announcement-modal-image" src="assets/img/ortam.jpeg" alt="Game Cafe güncel fiyat listesi">
+                </div>
+                <div class="col-lg-6 announcement-modal-copy">
+                  <span class="announcement-kind">Fiyat güncellemesi</span>
+                  <p>Fiyat listesi güncellendi. Orta segment PC 150 TL/saat, üst segment PC 200 TL/saat ve PlayStation 5 Pro 300 TL/saat.</p>
+                  <a class="announcement-pdf-link" href="assets/docs/game-cafe-fiyat-listesi.pdf" target="_blank" rel="noopener">
+                    <i class="bi bi-file-earmark-pdf me-2"></i>Fiyat Listesini PDF Olarak Aç</a>
+                </div>
+              </div>
+            </div>
+            <div class="modal-footer">
+              <button type="button" class="btn-get-started" data-bs-dismiss="modal">Kapat</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <!-- sık sorulan sorular -->
+      <section id="faq" class="faq section">
+        <div class="container section-title" data-aos="fade-up">
+          <h2>Sık Sorulan Sorular</h2>
+          <p>Oyun alanları, ücretler ve duyurular hakkında</p>
+        </div>
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+              <div class="faq-container">
+                <div class="faq-item faq-active">
+                  <h3>Hangi oyun alanları bulunuyor?</h3>
+                  <div class="faq-content">
+                    <p>Orta segment bilgisayar, üst segment bilgisayar ve PlayStation 5 Pro alanı seçenekleri bulunuyor.</p>
+                  </div>
+                  <i class="faq-toggle bi bi-chevron-right"></i>
+                </div>
+                <div class="faq-item">
+                  <h3>Saatlik kullanım ücretleri nedir?</h3>
+                  <div class="faq-content">
+                    <p>Orta segment PC 150 TL/saat, üst segment PC 200 TL/saat ve PlayStation 5 Pro alanı 300 TL/saat olarak listelenmiştir.</p>
+                  </div>
+                  <i class="faq-toggle bi bi-chevron-right"></i>
+                </div>
+              </div>
+            </div>
+            <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+              <div class="faq-container">
+                <div class="faq-item">
+                  <h3>Bilgisayarların donanım özelliklerini nerede görebilirim?</h3>
+                  <div class="faq-content">
+                    <p>Ana sayfadaki Oyun Alanlarımız sliderında işlemci, ekran kartı, bellek ve monitör bilgileri yer alıyor.</p>
+                  </div>
+                  <i class="faq-toggle bi bi-chevron-right"></i>
+                </div>
+                <div class="faq-item">
+                  <h3>Turnuva ve oyun duyurularını nereden takip edebilirim?</h3>
+                  <div class="faq-content">
+                    <p>Güncel oyun, turnuva ve etkinlik haberleri için Duyurular bölümünü takip edebilirsin.</p>
+                  </div>
+                  <i class="faq-toggle bi bi-chevron-right"></i>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section><!-- sık sorulan sorular sonu -->
+      <!-- iletişim bölümü -->
+      <section id="contact" class="contact section">
+        <div class="container section-title" data-aos="fade-up">
+          <h2>İletişim</h2>
+          <p>Şikâyet, öneri ve soruların için bize yaz</p>
+        </div>
+        <div class="container" data-aos="fade-up" data-aos-delay="100">
+          <div class="row gy-4">
+            <div class="col-lg-5">
+              <div class="row gy-4">
+                <div class="col-md-6">
+                  <div class="info-item">
+                    <i class="bi bi-geo-alt"></i>
+                    <h3>Adres</h3>
+                    <p>Kocaeli Üniversitesi Teknoloji Fakültesi, Umuttepe Yerleşkesi, İzmit / Kocaeli</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="info-item">
+                    <i class="bi bi-telephone"></i>
+                    <h3>Telefon</h3>
+                    <p>000 000 00 00 (örnek)</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="info-item">
+                    <i class="bi bi-envelope"></i>
+                    <h3>E-posta</h3>
+                    <p>gamecafe@example.com (örnek)</p>
+                  </div>
+                </div>
+                <div class="col-md-6">
+                  <div class="info-item">
+                    <i class="bi bi-clock"></i>
+                    <h3>Çalışma Saatleri</h3>
+                    <p>Her gün: 12.00 – 00.00</p>
+                  </div>
+                </div>
+              </div>
+              <div class="map-placeholder mt-4 p-0 overflow-hidden">
+                <iframe
+                  title="Kocaeli Üniversitesi Teknoloji Fakültesi haritası"
+                  src="https://maps.google.com/maps?q=Kocaeli%20%C3%9Cniversitesi%20Teknoloji%20Fak%C3%BCltesi%20Umuttepe%20%C4%B0zmit&output=embed"
+                  width="100%"
+                  height="240"
+                  style="border:0; border-radius:12px;"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                >
+                </iframe>
+              </div>
+            </div>
+            <div class="col-lg-7">
+              <form
+                id="contact-form"
+                class="php-email-form"
+                onsubmit="event.preventDefault(); document.getElementById('contact-form-notice').hidden=false;"
+              >
+                <div class="row gy-4">
+                  <div class="col-md-6">
+                    <label class="form-label" for="contact-name">Ad Soyad</label>
+                    <input id="contact-name" type="text" name="name" class="form-control" placeholder="Adınız ve soyadınız" required>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="contact-email">E-posta</label>
+                    <input id="contact-email" type="email" name="email" class="form-control" placeholder="ornek@eposta.com" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="contact-subject">Başlık</label>
+                    <input id="contact-subject" type="text" name="subject" class="form-control" placeholder="Mesajınızın konusu" required>
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="contact-message">İçerik</label>
+                    <textarea
+                      id="contact-message"
+                      name="message"
+                      class="form-control"
+                      rows="6"
+                      placeholder="Şikâyet veya önerinizi yazın"
+                      required
+                    >
+                    </textarea>
+                  </div>
+                  <div class="col-12">
+                    <button type="submit">Formu Gönder</button>
+                    <p id="contact-form-notice" class="mt-3" hidden>Form arayüzü hazır. Gerçek e-posta gönderimi için sunucu bağlantısı gerekir.</p>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section><!-- iletişim bölümü sonu -->
+    </main>
+    <footer id="footer" class="footer">
+      <div class="container footer-top">
+        <div class="row gy-4">
+          <div class="col-lg-4 col-md-6 footer-about">
+            <a href="#hero" class="d-flex align-items-center">
+              <span class="sitename">Game Cafe</span>
+            </a>
+            <p class="mt-3">Oyun alanları, bilgisayar seçenekleri ve oyuncu etkinlikleriyle buluşma noktası.</p>
+            <div class="footer-contact">
+              <p>
+                <strong>Adres:</strong> Kocaeli Üniversitesi Teknoloji Fakültesi, Umuttepe Yerleşkesi, İzmit / Kocaeli</p>
+              <p>
+                <strong>Telefon:</strong> 000 000 00 00 (örnek)</p>
+              <p>
+                <strong>E-posta:</strong> gamecafe@example.com (örnek)</p>
+            </div>
+          </div>
+          <div class="col-lg-2 col-md-3 footer-links">
+            <h4>Hızlı Bağlantılar</h4>
+            <ul>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#about">Hakkımızda</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#values">Oyun Alanları</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#pricing">Ücretler</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="duyurular.html">Duyurular</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#contact">İletişim</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-3 footer-links">
+            <h4>Oyun Alanları</h4>
+            <ul>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#values">Orta Segment PC</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#values">Üst Segment PC</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="#values">PlayStation 5 Pro</a>
+              </li>
+              <li>
+                <i class="bi bi-chevron-right"></i>
+                <a href="index.html#recent-posts">Turnuva ve Etkinlikler</a>
+              </li>
+            </ul>
+          </div>
+          <div class="col-lg-3 col-md-12">
+            <h4>Sosyal Medya</h4>
+            <p>Game Cafe duyuruları ve paylaşımları</p>
+            <div class="social-links d-flex mb-3">
+              <a href="https://www.youtube.com/" target="_blank" rel="noopener noreferrer" aria-label="YouTube">
+                <i class="bi bi-youtube"></i>
+              </a>
+              <a href="https://www.instagram.com/" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                <i class="bi bi-instagram"></i>
+              </a>
+            </div>
+            <p>
+              <strong>Web tasarımı:</strong> Talha Kalyoncu</p>
+            <p>
+              <strong>Öğrenci numarası:</strong> 241307096</p>
+          </div>
+        </div>
+      </div>
+      <div class="container copyright text-center mt-4">
+        <p>© <strong class="px-1 sitename">Game Cafe</strong> <span>Tüm hakları saklıdır.</span>
+        </p>
+        <div class="credits">Web tasarımı: Talha Kalyoncu · 241307096 · Kullanılan şablon: FlexStart</div>
+        <a class="btn-getstarted d-inline-block mt-3" href="admin-panel.html" target="_blank" rel="noopener">Yönetim Paneline Git</a>
+      </div>
+    </footer>
+    <!-- Scroll Top -->
+    <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+      <i class="bi bi-arrow-up-short"></i>
+    </a>
+    <!-- Vendor JS Files -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+    <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script><!-- Main JS File -->
+    <script src="assets/js/main.js"></script>
+    <script>
+    (() => {
+      // oyun istasyonu dağılım grafiğini güncelle
+      const data = document.querySelector('#station-chart .station-chart-card');
+      const donut = document.getElementById('station-donut');
+      if (!data || !donut) return;
+      const values = [
+        { label: 'Orta Segment PC', value: Number(data.dataset.stationMid) },
+        { label: 'Üst Segment PC', value: Number(data.dataset.stationUpper) },
+        { label: 'PlayStation 5 Pro', value: Number(data.dataset.stationPs) }
+      ];
+      const total = values.reduce((sum, item) => sum + item.value, 0);
+      if (!total || values.some((item) => !Number.isFinite(item.value))) return;
+      const firstEnd = values[0].value / total * 100;
+      const secondEnd = (values[0].value + values[1].value) / total * 100;
+      donut.style.setProperty('--first-end', `${firstEnd}%`);
+      donut.style.setProperty('--second-end', `${secondEnd}%`);
+      document.getElementById('station-total').textContent = total;
+      values.forEach((item, index) => {
+        document.getElementById(`station-label-${index}`).textContent = item.label;
+        document.getElementById(`station-count-${index}`).textContent = item.value;
+        document.getElementById(`station-percent-${index}`).textContent = `${Math.round(item.value / total * 100)}%`;
+      });
+      donut.setAttribute('aria-label', values.map((item) => `${item.label}: ${item.value}`).join(', '));
+    })();
+  </script>
+  </body>
+</html>
