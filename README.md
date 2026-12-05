@@ -8,7 +8,7 @@ TBL303 Web Tasarımı, 2026-2027 Güz Dönemi
 
 **Proje dosyaları:** [Google Drive klasörünü aç](https://drive.google.com/drive/folders/1pVTxfPPPonjPUh3A0WNAzyQ1vYtHvTjf)  
 **Yayımlanan site:** [Game Cafe web sitesini aç](https://talha-kalyoncu.github.io/game_cafe_web/)  
-**GitHub kod deposu:** [game_cafe_web](https://github.com/talha-kalyoncu/game_cafe_web)
+
 
 ## Özet
 
